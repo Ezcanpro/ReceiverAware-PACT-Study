@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Datasets (fetched via scripts/download_hotpotqa.sh)
+data/
+
+# Run outputs
+*.jsonl
+*.log
+results/*
+!results/summary.csv
+!results/summary.json
+!results/api_hotpotqa5_summary.csv
+!results/api_hotpotqa5_summary.json
+!results/hotpotqa10_comparison.csv
+!results/hotpotqa10_comparison.json
+!results/hotpotqa20_comparison.csv
+!results/hotpotqa20_comparison.json
+!results/hotpotqa20_results_README.md
+!results/receiver_aware_hotpotqa5_comparison.csv
+!results/receiver_aware_hotpotqa5_comparison.json
+!results/receiver_aware_hotpotqa5_token_usage.csv
+!results/receiver_aware_hotpotqa5_results_README.md
+!results/receiver_aware_offline_summary.csv
+!results/receiver_aware_offline_summary.json
+!results/token_usage.csv
+!results/run_log.md
+logs/
+
+# Local Claude Code state
+.claude/
+
+# Misc
+.env
+*.zip
+.DS_Store

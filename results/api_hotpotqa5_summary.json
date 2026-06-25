@@ -1,0 +1,16 @@
+{
+  "experiment": "api-backed HotpotQA small subset",
+  "method": "PACT",
+  "task": "HotpotQA dev-distractor split-evidence",
+  "model": "private-openai-compatible-model",
+  "num_samples": 5,
+  "exact_match": 0.6,
+  "avg_f1": 0.8476,
+  "correct": 3,
+  "avg_communication_tokens": 305.8,
+  "avg_total_tokens": 3919.6,
+  "avg_turns": 4.0,
+  "data_path": "data/hotpot_dev_distractor_v1.json",
+  "output_path": "results\\api_hotpotqa5_pact.jsonl",
+  "notes": "API-backed small subset, not full official Qwen3-14B/vLLM reproduction."
+}

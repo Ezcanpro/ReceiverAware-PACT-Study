@@ -1,0 +1,2 @@
+# The dependency-free small-scale reproduction uses only the Python standard library.
+# Create the venv, then run scripts/small_scale_reproduction.py without installing packages.

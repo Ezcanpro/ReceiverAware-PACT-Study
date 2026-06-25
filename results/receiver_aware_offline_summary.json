@@ -1,0 +1,18 @@
+{
+  "method": "receiver_aware_pact_offline_adapter",
+  "task_or_setting": "offline adapter smoke from results\\hotpotqa10_pact.jsonl",
+  "model": "N/A - reused existing PACT outputs",
+  "num_samples": 5,
+  "success_rate": 0.6,
+  "avg_tokens": 826.8,
+  "avg_prompt_tokens": "N/A",
+  "avg_completion_tokens": "N/A",
+  "avg_message_chars": 1097.1,
+  "token_reduction_vs_full": "N/A",
+  "token_reduction_vs_pact": "N/A",
+  "avg_latency": 0.0012,
+  "performance_delta_vs_pact": "N/A",
+  "tokens_per_success": 1378.0,
+  "receiver_specificity_score": 1.0,
+  "notes": "Offline smoke test for receiver-aware adapter; no new API calls."
+}

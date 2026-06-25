@@ -1,0 +1,2 @@
+method,task_or_setting,model,num_samples,success_rate,avg_tokens,avg_prompt_tokens,avg_completion_tokens,avg_message_chars,token_reduction_vs_full,token_reduction_vs_pact,avg_latency,performance_delta_vs_pact,tokens_per_success,receiver_specificity_score,notes
+receiver_aware_pact_offline_adapter,offline adapter smoke from results\hotpotqa10_pact.jsonl,N/A - reused existing PACT outputs,5,0.6,826.8,N/A,N/A,1097.1,N/A,N/A,0.0012,N/A,1378.0,1.0,Offline smoke test for receiver-aware adapter; no new API calls.
