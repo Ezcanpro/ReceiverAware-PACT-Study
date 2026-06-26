@@ -1,4 +1,6 @@
-# PACT and Receiver-aware PACT Study Notes
+# RoleAware-MultiAgent-CodeGen
+
+Personal study repository for role-aware multi-agent communication experiments based on PACT and Receiver-aware PACT.
 
 This working copy reproduces and extends **PACT: Protocolized Action-state Communication and Transmission** from the paper **What Should Agents Say? Action-state Communication for Efficient Multi-Agent Systems**.
 
