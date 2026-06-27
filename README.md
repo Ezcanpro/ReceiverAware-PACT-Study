@@ -1,4 +1,4 @@
-# RoleAware-MultiAgent-CodeGen
+# ReceiverAware-PACT-Study
 
 Personal study repository for role-aware multi-agent communication experiments based on PACT and Receiver-aware PACT.
 
