@@ -1,0 +1,57 @@
+{
+  "Planner": {
+    "goal": "decompose the task and produce a plan",
+    "needs": ["task_prompt", "requirements", "constraints", "input_output"],
+    "does_not_need": ["full_history", "long_code_trace", "unrelated_review"],
+    "preferred_format": "structured bullet plan",
+    "default_granularity": "medium"
+  },
+  "Coder": {
+    "goal": "generate executable code",
+    "needs": ["task_prompt", "signature", "requirements", "algorithm_idea", "edge_cases", "current_code"],
+    "does_not_need": ["full_dialogue", "long_private_reasoning", "irrelevant_discussion"],
+    "preferred_format": "implementation instruction + concise bullet points",
+    "default_granularity": "medium"
+  },
+  "Tester": {
+    "goal": "generate and execute tests",
+    "needs": ["signature", "expected_behavior", "constraints", "edge_cases", "current_code"],
+    "does_not_need": ["planner_long_reasoning", "full_dialogue", "unrelated_design_discussion"],
+    "preferred_format": "test checklist + executable test cases",
+    "default_granularity": "medium"
+  },
+  "Reviewer": {
+    "goal": "review correctness and robustness",
+    "needs": ["task_prompt", "signature", "constraints", "current_code", "test_result", "runtime_error"],
+    "does_not_need": ["full_dialogue", "unrelated_planning_details"],
+    "preferred_format": "review checklist",
+    "default_granularity": "high"
+  },
+  "Final": {
+    "goal": "produce the final answer or final code",
+    "needs": ["task_prompt", "current_answer", "sender_result", "previous_messages", "environment_state"],
+    "does_not_need": ["full_history", "irrelevant_discussion", "long_private_reasoning"],
+    "preferred_format": "final revision instruction + final output requirement",
+    "default_granularity": "high"
+  },
+  "EvidenceAgent": {
+    "goal": "combine partial evidence with the receiver's local evidence",
+    "needs": ["task_prompt", "environment_state", "sender_result", "sender_action", "constraints"],
+    "does_not_need": ["full_history", "long_private_reasoning", "unrelated_context"],
+    "preferred_format": "compact evidence handoff",
+    "default_granularity": "medium"
+  },
+  "Solver": {
+    "goal": "produce the final answer or final code",
+    "needs": ["task_prompt", "current_answer", "sender_result", "previous_messages", "environment_state"],
+    "does_not_need": ["full_history", "irrelevant_discussion"],
+    "preferred_format": "final answer with compact evidence",
+    "default_granularity": "high"
+  },
+  "Critic": {
+    "alias_for": "Reviewer"
+  },
+  "Refiner": {
+    "alias_for": "Final"
+  }
+}
