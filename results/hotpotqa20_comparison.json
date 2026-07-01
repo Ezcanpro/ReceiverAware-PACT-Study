@@ -1,0 +1,78 @@
+{
+  "experiment": "api-backed HotpotQA communication comparison",
+  "data_path": "data/hotpot_dev_distractor_v1.json",
+  "max_samples": 20,
+  "model": "private-openai-compatible-model",
+  "methods": [
+    "full_content",
+    "brief_summary",
+    "artifact_only",
+    "pact"
+  ],
+  "summary": [
+    {
+      "Method": "Full Content",
+      "Task / Setting": "HotpotQA dev-distractor split-evidence, first 20 samples",
+      "Model": "private-openai-compatible-model",
+      "Num Samples": 20,
+      "Exact Match": 0.65,
+      "Average F1": 0.8215,
+      "Correct": 13,
+      "Avg Communication Tokens": 355.1,
+      "Avg Total Tokens": 4240.5,
+      "Avg Turns": 4.0,
+      "Total Time": 473.05,
+      "Time Per Sample": 23.6525,
+      "Tokens Per Correct Answer": 546.3,
+      "Notes": "High-information baseline that shares broad local evidence."
+    },
+    {
+      "Method": "Brief Summary",
+      "Task / Setting": "HotpotQA dev-distractor split-evidence, first 20 samples",
+      "Model": "private-openai-compatible-model",
+      "Num Samples": 20,
+      "Exact Match": 0.65,
+      "Average F1": 0.8232,
+      "Correct": 13,
+      "Avg Communication Tokens": 152.8,
+      "Avg Total Tokens": 3788.6,
+      "Avg Turns": 4.0,
+      "Total Time": 420.58,
+      "Time Per Sample": 21.0291,
+      "Tokens Per Correct Answer": 235.1,
+      "Notes": "Compressed natural-language communication baseline."
+    },
+    {
+      "Method": "Artifact Only",
+      "Task / Setting": "HotpotQA dev-distractor split-evidence, first 20 samples",
+      "Model": "private-openai-compatible-model",
+      "Num Samples": 20,
+      "Exact Match": 0.5,
+      "Average F1": 0.6565,
+      "Correct": 10,
+      "Avg Communication Tokens": 95.8,
+      "Avg Total Tokens": 3640.1,
+      "Avg Turns": 4.0,
+      "Total Time": 400.52,
+      "Time Per Sample": 20.0261,
+      "Tokens Per Correct Answer": 191.5,
+      "Notes": "Minimal artifact baseline; intentionally drops most state."
+    },
+    {
+      "Method": "PACT",
+      "Task / Setting": "HotpotQA dev-distractor split-evidence, first 20 samples",
+      "Model": "private-openai-compatible-model",
+      "Num Samples": 20,
+      "Exact Match": 0.6,
+      "Average F1": 0.8143,
+      "Correct": 12,
+      "Avg Communication Tokens": 301.4,
+      "Avg Total Tokens": 4387.6,
+      "Avg Turns": 4.0,
+      "Total Time": 462.87,
+      "Time Per Sample": 23.1437,
+      "Tokens Per Correct Answer": 502.3,
+      "Notes": "Structured ACTION / STATE / RESULT communication."
+    }
+  ]
+}

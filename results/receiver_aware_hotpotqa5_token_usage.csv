@@ -1,0 +1,6 @@
+Method,avg_tokens,avg_prompt_tokens,avg_completion_tokens,Avg Communication Tokens,avg_message_chars,token_reduction_vs_full,token_reduction_vs_pact,tokens_per_success,receiver_specificity_score
+Full Content,3731.6,3397.8,333.8,333.8,423.4,0.0,0.0514,6219.3,N/A
+Brief Summary,3311.8,3161.0,150.8,150.8,202.6,0.1125,0.1582,5519.7,N/A
+Artifact Only,3184.6,3084.0,100.6,100.6,87.2,0.1466,0.1905,5307.7,N/A
+PACT,3934.0,3621.2,312.8,312.8,415.9,-0.0542,0.0,6556.7,N/A
+Receiver-aware PACT,3704.8,3445.4,367.0,367.0,475.5,0.0072,0.0583,6174.7,0.6

@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "toy-eiffel-europe",
+    "question": "What continent is the country that contains the Eiffel Tower located in?",
+    "answer": "Europe",
+    "bridge_entity": "France",
+    "type": "bridge",
+    "level": "easy",
+    "supporting_facts": [
+      ["Eiffel Tower", 0],
+      ["France", 0]
+    ],
+    "context": [
+      ["Eiffel Tower", ["The Eiffel Tower is located in Paris, France."]],
+      ["France", ["France is a country in Europe."]],
+      ["Tokyo Tower", ["Tokyo Tower is located in Tokyo, Japan."]],
+      ["Sydney Opera House", ["The Sydney Opera House is in Sydney, Australia."]],
+      ["Mount Everest", ["Mount Everest lies in the Himalayas."]],
+      ["Amazon River", ["The Amazon River flows through South America."]],
+      ["Canada", ["Canada is a country in North America."]],
+      ["Nile", ["The Nile is a major river in Africa."]],
+      ["Greenland", ["Greenland is the world's largest island."]],
+      ["Sahara", ["The Sahara is a large desert in Africa."]]
+    ]
+  },
+  {
+    "_id": "toy-inception-country",
+    "question": "In which country was the director of Inception born?",
+    "answer": "United Kingdom",
+    "bridge_entity": "Christopher Nolan",
+    "type": "bridge",
+    "level": "easy",
+    "supporting_facts": [
+      ["Inception", 0],
+      ["Christopher Nolan", 0]
+    ],
+    "context": [
+      ["Inception", ["Inception was written and directed by Christopher Nolan."]],
+      ["Christopher Nolan", ["Christopher Nolan was born in London, United Kingdom."]],
+      ["The Matrix", ["The Matrix was directed by the Wachowskis."]],
+      ["Avatar", ["Avatar was directed by James Cameron."]],
+      ["London", ["London is the capital city of the United Kingdom."]],
+      ["Dunkirk", ["Dunkirk is another film directed by Christopher Nolan."]],
+      ["Interstellar", ["Interstellar is a science fiction film."]],
+      ["Los Angeles", ["Los Angeles is a city in California."]],
+      ["Denis Villeneuve", ["Denis Villeneuve was born in Canada."]],
+      ["Ridley Scott", ["Ridley Scott was born in England."]]
+    ]
+  },
+  {
+    "_id": "toy-mona-lisa-capital",
+    "question": "What is the capital of the country where the Mona Lisa is displayed?",
+    "answer": "Paris",
+    "bridge_entity": "France",
+    "type": "bridge",
+    "level": "easy",
+    "supporting_facts": [
+      ["Mona Lisa", 0],
+      ["France", 0]
+    ],
+    "context": [
+      ["Mona Lisa", ["The Mona Lisa is displayed at the Louvre Museum in France."]],
+      ["France", ["The capital of France is Paris."]],
+      ["The Starry Night", ["The Starry Night is held by the Museum of Modern Art in New York City."]],
+      ["Louvre Museum", ["The Louvre Museum is a large art museum."]],
+      ["Madrid", ["Madrid is the capital of Spain."]],
+      ["Spain", ["Spain is a country in Europe."]],
+      ["Italy", ["The capital of Italy is Rome."]],
+      ["Van Gogh", ["Vincent van Gogh was a Dutch painter."]],
+      ["British Museum", ["The British Museum is located in London."]],
+      ["Germany", ["The capital of Germany is Berlin."]]
+    ]
+  }
+]

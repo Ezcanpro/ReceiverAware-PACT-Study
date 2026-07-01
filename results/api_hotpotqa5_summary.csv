@@ -1,0 +1,2 @@
+Method,Task / Setting,Model,Performance,Avg Tokens,Token Reduction,Notes
+PACT,"HotpotQA dev-distractor split-evidence, first 5 samples",private-openai-compatible-model,EM 0.60; F1 0.8476,305.8,N/A,API-backed PACT small subset; no baseline run on this subset yet.

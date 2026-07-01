@@ -1,0 +1,5 @@
+Method,Task / Setting,Model,Num Samples,Exact Match,Average F1,Correct,Avg Communication Tokens,Avg Total Tokens,Avg Turns,Total Time,Time Per Sample,Tokens Per Correct Answer,Notes
+Full Content,"HotpotQA dev-distractor split-evidence, first 20 samples",private-openai-compatible-model,20,0.65,0.8215,13,355.1,4240.5,4.0,473.05,23.6525,546.3,High-information baseline that shares broad local evidence.
+Brief Summary,"HotpotQA dev-distractor split-evidence, first 20 samples",private-openai-compatible-model,20,0.65,0.8232,13,152.8,3788.6,4.0,420.58,21.0291,235.1,Compressed natural-language communication baseline.
+Artifact Only,"HotpotQA dev-distractor split-evidence, first 20 samples",private-openai-compatible-model,20,0.5,0.6565,10,95.8,3640.1,4.0,400.52,20.0261,191.5,Minimal artifact baseline; intentionally drops most state.
+PACT,"HotpotQA dev-distractor split-evidence, first 20 samples",private-openai-compatible-model,20,0.6,0.8143,12,301.4,4387.6,4.0,462.87,23.1437,502.3,Structured ACTION / STATE / RESULT communication.
